@@ -50,16 +50,18 @@
 <line x1="196.5" y1="266.9" x2="189.6" y2="267.8" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>
 <line x1="196.0" y1="258.0" x2="189.0" y2="258.0" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>
 <line x1="196.5" y1="249.1" x2="189.6" y2="248.2" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>
-<line x1="198.2" y1="240.3" x2="153.2" y2="229.2" stroke="#C8A45C" stroke-width="12" stroke-linecap="round" opacity=".16"/>
-<line x1="198.2" y1="240.3" x2="153.2" y2="229.2" stroke="#C8A45C" stroke-width="4.5" stroke-linecap="round"/>
-<circle cx="153.2" cy="229.2" r="4.5" fill="#C8242A"><animate attributeName="r" values="3.5;6;3.5" dur="2.6s" repeatCount="indefinite"/></circle>
+<line x1="198.2" y1="240.3" x2="152.1" y2="229.0" stroke="#C8A45C" stroke-width="12" stroke-linecap="round" opacity=".16"/>
+<line x1="198.2" y1="240.3" x2="152.1" y2="229.0" stroke="#C8A45C" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="152.1" cy="229.0" r="4.5" fill="#C8242A"><animate attributeName="r" values="3.5;6;3.5" dur="2.6s" repeatCount="indefinite"/></circle>
 <line x1="200.8" y1="231.8" x2="194.3" y2="229.3" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>
 <line x1="204.5" y1="223.6" x2="198.3" y2="220.4" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>
-<line x1="209.1" y1="216.0" x2="203.3" y2="212.0" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>
-<line x1="214.6" y1="208.9" x2="142.8" y2="145.3" stroke="#C8A45C" stroke-width="12" stroke-linecap="round" opacity=".16"/>
-<line x1="214.6" y1="208.9" x2="142.8" y2="145.3" stroke="#C8A45C" stroke-width="4.5" stroke-linecap="round"/>
-<circle cx="142.8" cy="145.3" r="4.5" fill="#C8242A"><animate attributeName="r" values="3.5;6;3.5" dur="2.6s" repeatCount="indefinite"/></circle>
-<text x="130.8" y="137.7" text-anchor="end" font-family="'SF Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1" fill="#E6C77E">PEAK 37</text>
+<line x1="209.1" y1="216.0" x2="130.1" y2="161.4" stroke="#C8A45C" stroke-width="12" stroke-linecap="round" opacity=".16"/>
+<line x1="209.1" y1="216.0" x2="130.1" y2="161.4" stroke="#C8A45C" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="130.1" cy="161.4" r="4.5" fill="#C8242A"><animate attributeName="r" values="3.5;6;3.5" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="116.9" y="155.3" text-anchor="end" font-family="'SF Mono','Cascadia Mono',Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1" fill="#E6C77E">PEAK 34</text>
+<line x1="214.6" y1="208.9" x2="181.7" y2="179.8" stroke="#C8A45C" stroke-width="12" stroke-linecap="round" opacity=".16"/>
+<line x1="214.6" y1="208.9" x2="181.7" y2="179.8" stroke="#C8A45C" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="181.7" cy="179.8" r="4.5" fill="#C8242A"><animate attributeName="r" values="3.5;6;3.5" dur="2.6s" repeatCount="indefinite"/></circle>
 <line x1="220.9" y1="202.6" x2="216.3" y2="197.4" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>
 <line x1="228.0" y1="197.1" x2="224.0" y2="191.3" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>
 <line x1="235.6" y1="192.5" x2="232.4" y2="186.3" stroke="#C8A45C" stroke-width="2" stroke-linecap="round" opacity=".28"/>

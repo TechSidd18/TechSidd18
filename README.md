@@ -172,7 +172,8 @@ Community: Codester Club (Creative Head)
 #### 🛰️ RECENT ACTIVITY
 
 <!--RECENT_ACTIVITY:START-->
-- Nothing public yet. Fresh start.
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`8h ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`8h ago`</sub>
 <!--RECENT_ACTIVITY:END-->
 
 ---

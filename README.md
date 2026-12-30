@@ -172,8 +172,9 @@ Community: Codester Club (Creative Head)
 #### 🛰️ RECENT ACTIVITY
 
 <!--RECENT_ACTIVITY:START-->
-- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`8h ago`</sub>
-- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`8h ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`12h ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`14h ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`15h ago`</sub>
 <!--RECENT_ACTIVITY:END-->
 
 ---

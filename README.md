@@ -172,12 +172,12 @@ Community: Codester Club (Creative Head)
 #### 🛰️ RECENT ACTIVITY
 
 <!--RECENT_ACTIVITY:START-->
-- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`1d ago`</sub>
-- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`1d ago`</sub>
-- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`1d ago`</sub>
-- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`1d ago`</sub>
-- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`1d ago`</sub>
-- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`1d ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`2d ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`2d ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`2d ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`2d ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`2d ago`</sub>
+- Pushed 1 commit to [TechSidd18/Eventora](https://github.com/TechSidd18/Eventora) &nbsp;<sub>`2d ago`</sub>
 <!--RECENT_ACTIVITY:END-->
 
 ---
